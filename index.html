@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <p1 class="text-3xl font-bold bg-gray-200 text-black-[#161515]">
+        payment information
+     </p1>
+       
+        
+    
+    
+    <form class="bg-gray-100 p-4 rounded">
+        <div>
+        <label for="name-on-card" class="block text-gray-700 font-bold mb-2">name on card</label>
+        <input type="text" id="name-on-card" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+         </div>
+
+         <div>
+        <label for="card-number" class="block text-gray-700 font-bold mb-2 mt-4">card number</label>
+        <input type="text" id="card-number" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700">
+        </div>
+
+        <div>
+        <label for="cvv" class="block text-gray-700 font-bold mb-2 mt-4">cvv</label>
+        <input type="text" id="cvv" class=" border rounded w-full py-2 px-3 text-gray-700">
+         </div>
+            <div>
+        <label for="expiry-date" class="text-gray-700 font-bold mb-2 mt-4">expiry date</label>
+        <input type="text" id="expiry-date" class=" border rounded w-full py-2 px-3 text-gray-700">
+         </div>
+    
+        <div>
+        <class="bg-gray-200 text-black-[#161515]">
+            <p class="text-lg font-bold mt-4 my-4 mx-220">950USD</p>
+        
+    
+    </div>
+        <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold my-2 mx-110 w-110px py-2 px-4 rounded">
+       confirm payment
+     </button>
+    </form>
+   
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+        
+</body>
+</html>
